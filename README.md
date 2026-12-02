@@ -11,7 +11,8 @@
 ![image alt](https://github.com/haseeb45555/heliverse-3d-helicopter-simulator-game/blob/908a660e0433b6406adc96860b971eb44044059e/hud.jpg)
 ![image alt](https://github.com/haseeb45555/heliverse-3d-helicopter-simulator-game/blob/908a660e0433b6406adc96860b971eb44044059e/combat.jpg)
 
-## About the game
+## About the game how to play 
+https://heliverse-3d-helicopter-simulator-g.vercel.app/
 
 HELIVERSE is a browser-based combat helicopter game built with Three.js. You fly an AH-64 Apache over a valley at sunset and take on two enemy bases — a military field base and a full Air Force Base on the plateau — in a single 10-minute run. No installation, no build step: open it in a browser and fly.
 
